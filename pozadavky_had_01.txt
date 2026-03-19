@@ -1,0 +1,7 @@
+herni pole 15*15 modre
+had zluty 3 pole
+    po jablku se o 1 pole zvetsi
+jablka cervena
+skore za 1 jablko 1 bod
+ovladani pomoci sipek
+konec hry po kousnuti do sebe nebo do kraje
